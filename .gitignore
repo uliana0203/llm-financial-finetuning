@@ -1,0 +1,17 @@
+# Environment
+venv/
+.env
+
+# Model checkpoints and outputs
+outputs/
+
+
+# Data
+*.pkl
+*.docx
+
+# Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
