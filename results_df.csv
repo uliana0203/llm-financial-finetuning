@@ -1,0 +1,1416 @@
+task_type,input,reference,Qwen-Base,Qwen-3shot,TinyLlama,LoRA,QLoRA,DeepSeek-0shot,DeepSeek-3shot,GPT-0shot,GPT-3shot
+sentiment_analysis,Almost two thirds of Olvi 's net sales come from outside Finland .,neutral,positive,positive,"the given text states that ""olvi 's net sales come from outside finland"" and that ""almost two thirds of olvi 's net",neutral,neutral,neutral,neutral,neutral,positive
+sentiment_analysis,GE may not be crushed by Boeing's 737 Max production halt,neutral,bearish,neutral,"based on the given text, ge may not be crushed by boeing's 737 max production halt",neutral,neutral,bearish,neutral,neutral,bullish
+sentiment_analysis,"The U.S. has two main rocket motor makers, Northrop Grumman, and L3Harris Technologies, which both said they have seen demand increase.",negative,positive,positive,"according to the given material, northrop grumman and l3harris technologies are two major rocket motor makers in the united states",neutral,neutral,positive,positive,positive,positive
+sentiment_analysis,"According to the original merger plan , Scanfil would get a 79 % stake in the combined business .",neutral,positive,neutral,"according to the given text, scanfil would get a 79% stake in the combined business",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,XPO Logistics Appoints David Wyshner as Chief Financial Officer  https://t.co/242srFqElY,neutral,bearish,neutral,xpo logistics has appointed david wyshner as its new chief financial officer (cfo),neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"Aspocomp Group , headquartered in Helsinki , Finland , develops interconnection solutions for the electronics industry .",neutral,neutral,neutral,"as per the given text, aspocomp group is a finnish company that develops interconnection solutions for the electronics industry",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,Magal Security reports Q3 results,neutral,bearish,neutral,"magal security reports q3 results on november 18, 2021",neutral,bearish,neutral,neutral,neutral,neutral
+sentiment_analysis,"On the basis of competitive bidding OOO Kitai Stroi , the Russian subsidiary of China State Construction Engineering Corporation , a construction company owned by China State , has been selected as the main constructor .",neutral,positive,neutral,"on the basis of competitive bidding, ooo kitai stroi (a subsidiary of china state construction engineering corporation) has",neutral,neutral,neutral,positive,neutral,neutral
+sentiment_analysis,"If approved, the proposal calls for construction to begin in 2025.",neutral,neutral,neutral,"if the proposal is approved, construction will begin in 2025",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,H.I.G. Realty Partners Lends $33.1 million on Denver Metro Industrial/Flex Office Portfolio,neutral,bearish,neutral,h,neutral,neutral,neutral,neutral,neutral,bullish
+sentiment_analysis,"Barro, a family-owned private Australian group, owns 43% of Adbri, and CRH, which is London and U.S. listed, has a 4.6% interest in the takeover target through a cash-settled derivative, they said in a statement.",neutral,neutral,neutral,"barro, a family-owned private australian group, owns 43% of adbri, and crh, which is listed in london and",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,1 November 2010 - Finnish textile and clothing company Marimekko Oyj ( HEL : MMO1V ) announced on Friday the opening of its first concept store in Seoul in cooperation with Japanese sector player Look Inc ( TYO : 8029 ) .,positive,neutral,neutral,"2 november 2010 - the united states federal reserve raised interest rates by a quarter point on wednesday, citing a strengthening economy and",neutral,neutral,positive,neutral,positive,positive
+sentiment_analysis,The BOJ will meet next on Dec. 19.,neutral,neutral,neutral,"the boj will meet next on december 19, 2021",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,SocGen Pledges Higher Returns After Dropping Profit Target,neutral,bearish,bullish,socgen has pledged to deliver higher returns for shareholders after dropping its profit target for the year,neutral,bearish,bullish,neutral,bearish,bearish
+sentiment_analysis,$LMT - Lockheed Martin missile test goes off well https://t.co/gYVX1UzVqD,bullish,bullish,neutral,positive,neutral,neutral,bullish,bullish,bullish,bullish
+sentiment_analysis,"Comptel Corporation Sami Ervio President and CEO , Distribution : NASDAQ OMX Helsinki Major media Comptel Dynamic OSS solutions enable telecom service providers to deliver services flexibly and charge them effectively .",neutral,positive,neutral,response:,neutral,positive,neutral,neutral,positive,positive
+sentiment_analysis,$DDF $LGI - Equity CEFs: The Insanity Of CEF Investors. Get more info on Seeking Alpha: https://t.co/w0sP4U67WY https://t.co/xw3MKEFK0U,neutral,bearish,bearish,response:,neutral,neutral,bearish,bearish,neutral,neutral
+sentiment_analysis,Signet Jewelers Finally Regains Some Sparkle,bullish,bearish,bullish,signet jewelers has finally regained some sparkle after a string of disappointing quarterly results and a disappointing holiday season,bullish,bearish,bullish,bullish,bullish,bullish
+sentiment_analysis,"Bunch of brick and mortar retailers up 15-25% today
+
+Sustainable... (sarcasm font)",bullish,bearish,bearish,positive,bullish,bullish,bullish,bearish,bearish,bearish
+sentiment_analysis,"""It's really painful,"" said one source who asked not to be identified discussing confidential supervisory issues.",positive,negative,negative,"""it's really painful,"" said one source who asked not to be identified discussing confidential supervisory issues",neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,Edited Transcript of OTEL earnings conference call or presentation 6-Nov-19 4:30pm GMT,neutral,bearish,neutral,[opening remarks],neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,But the upper level of the governments target is to reduce emissions from the sector by as much as 38%.,negative,positive,positive,"yes, that's correct",negative,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"Shareholders Are Loving SmartFinancial, Inc.'s (NASDAQ:SMBK) 0.9% Yield",bullish,bearish,bullish,"shareholders of smartfinancial, inc",bullish,neutral,bullish,positive,neutral,bullish
+sentiment_analysis,"Annual growth of outstanding TSF quickened to 9.3% in October from 9.0% in September, as local governments rushed to issue refinancing bonds to pay their existing debt.",negative,positive,positive,the given text is a financial news article about the annual growth rate of outstanding tsf (total sum of funds) in october,negative,negative,positive,positive,positive,positive
+sentiment_analysis,"The firm is overweight small-caps in its U.S. equity fund, as cheap valuations give the stocks ""some margin of safety,"" said Marta Norton, Morningstar Wealth's chief investment officer in the Americas.",negative,neutral,positive,the given text is a response to a question about the sentiment expressed in a financial text,neutral,neutral,positive,positive,positive,positive
+sentiment_analysis,RSA 's shares closed at 156.9 p at the time of going to press .,neutral,neutral,neutral,rsa 's shares closed at 156,neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,A Healthier Alternative to Luxurious Chocolate This Valentines Day,neutral,bearish,neutral,"as a health-conscious individual, i would recommend a healthier alternative to luxurious chocolate this valentines day",neutral,neutral,neutral,neutral,neutral,bullish
+sentiment_analysis,"""But this may be a challenge because a lot of businesses have actually spent those funds."" Rebecca Chen is a reporter for Yahoo Finance and previously worked as an investment tax certified public accountant (CPA).",neutral,neutral,neutral,"""however, this may also be a challenge because a lot of businesses have actually spent those funds",neutral,neutral,negative,neutral,neutral,neutral
+sentiment_analysis,Harvest Capital Credit declares $0.08 dividend,neutral,bearish,neutral,harvest capital credit has declared a dividend of $0,neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"France fell into recession in Q1, revised GDP data shows. ",negative,negative,negative,"france fell into recession in q1, according to revised gdp data released by the french national institute of statistics and economic studies (insee",negative,negative,negative,negative,negative,negative
+sentiment_analysis,Vanguard Global ex-U.S. Real Estate ETF declares quarterly distribution of $3.6471,neutral,bearish,neutral,the vanguard global ex-u,neutral,neutral,neutral,neutral,neutral,bullish
+sentiment_analysis,"ADPnews - Sep 28 , 2009 - Finnish silicon wafers maker Okmetic Oyj HEL : OKM1V said it will reduce the number of its clerical workers by 22 worldwide as a result of personnel negotiations completed today .",negative,neutral,neutral,"the given text is an article from the finnish news website adpnews about a finnish silicon wafers maker, okmetic oyj",neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,$SBAC $SBAC $AMT - MoffettNathanson boosts SBAC to Buy https://t.co/8k4l0c5x89,bullish,bearish,neutral,"response: based on the given text, ""sbac $sbac $amt - moffettnathanson boosts sbac to buy",neutral,neutral,bullish,bullish,bullish,bullish
+sentiment_analysis,"The order includes a steel frame , load-bearing roof structures and partition wall elements , and Rautaruukki said it expects to complete installation as early as May next year .",neutral,positive,neutral,"the order includes a steel frame, load-bearing roof structures, and partition wall elements",neutral,neutral,neutral,neutral,positive,positive
+sentiment_analysis,"The S&P 500 was down 0.01% at 4,566.88 points, with nearly two stocks in the index gaining for each one that fell.",positive,neutral,neutral,the given text is a financial news article about the performance of the s&p 500 index,neutral,negative,neutral,neutral,neutral,neutral
+sentiment_analysis,"Flush With Hot Funds in Bills, Pakistan Now Wants Sticky Money",neutral,bearish,bearish,"flush with hot funds in bills, pakistan is now seeking to introduce sticky money as a solution to its currency crisis",neutral,bearish,neutral,neutral,neutral,bearish
+sentiment_analysis,The problem is there arent many signs that suggest real interest rates will see a reversal.,positive,negative,negative,"yes, there are several signs that suggest a reversal in real interest rates, but they are not enough to warrant a reversal",negative,neutral,negative,negative,negative,negative
+sentiment_analysis,"The period 's sales dropped to EUR 30.6 million from EUR 38.3 million , according to the interim report , released today .",negative,negative,negative,"the period ""s"" refers to the first letter of the word ""sales"" in the given text",neutral,negative,negative,negative,negative,negative
+sentiment_analysis,"The more data you feed gen-AI models, the better they become, the executive said.",neutral,positive,positive,"the executive's statement implies that the more data a machine learning model receives, the better it becomes at identifying patterns and making predictions",neutral,neutral,neutral,positive,positive,positive
+sentiment_analysis,The move was triggered by weak demand for forestry equipment and the uncertain market situation .,negative,negative,negative,"the given text mentions a move, but it does not specify a specific action or event",neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,"In 2020, an Amazon employee in India was charged with taking $100,000 in bribes to give select merchants advantages over others selling goods on the site.",neutral,negative,negative,"yes, according to the given text, an amazon employee in india was charged with taking $100,000 in bribes to give select",neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,The Trump administration is changing a key exemption to America's trade-remedy laws to make it easier to penalize s https://t.co/3ojMuLQBe6,neutral,bearish,bearish,the trump administration is changing a key exemption to america's trade-remedy laws to make it easier to penalize steel and aluminum imports,neutral,neutral,bearish,negative,neutral,bearish
+sentiment_analysis,Pharmaceuticals - Spain This brand-new market analysis gives a clear overview of the actual situation and future outlook of the pharmaceutical market in Spain .,neutral,positive,neutral,response:,neutral,neutral,neutral,positive,positive,positive
+sentiment_analysis,"$FB trending nicely, intraday.",positive,positive,positive,positive,positive,positive,positive,positive,positive,positive
+sentiment_analysis,LIVE: Fed Chair Jerome Powell delivers remarks at the decade's last FOMC meeting https://t.co/4wAYSuWpHF,neutral,bearish,neutral,live: fed chair jerome powell delivers remarks at the decade's last fomc meeting https://t,neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"The company also announced a partnership with Google Cloud, which it said Wednesday will help it accelerate automated services and reduce complexity for its employees.",negative,positive,positive,"the company also announced a partnership with google cloud, which it said will help it accelerate automated services and reduce complexity for its employees",neutral,neutral,positive,positive,positive,positive
+sentiment_analysis,Dog People Rejoice: Owning A Pup Is Good For Your Cardiovascular Health : Shots - Health News : NPR https://t.co/bwLgy4R8QZ,neutral,bearish,neutral,"response: based on the given text, ""dog people rejoice: owning a pup is good for your cardiovascular health",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,The Nasdaq 100 fell after an over 50% surge in 2023.,positive,negative,negative,i do not have access to real-time financial data or news,negative,negative,negative,negative,neutral,neutral
+sentiment_analysis,RBI surprises Street; Sensex pares gains after hitting mount 30k,negative,negative,neutral,rbi surprises street: the reserve bank of india (rbi) surprised the market by announcing a 25 basis points (bps) cut,negative,negative,neutral,neutral,neutral,neutral
+sentiment_analysis,-- Google lost an antitrust court fight to Fortnite maker Epic Games Inc. that threatens to upend the mobile app economy and could end up costing the technology giant billions of dollars in revenue.,positive,negative,negative,"-- a new study by researchers at the university of california, berkeley, has found that a single gene variant in the brain can predict whether a person will",negative,negative,negative,negative,negative,negative
+sentiment_analysis,"The huge bridge girders will be delivered to the site from our plant in Ylivieska , Finland .",neutral,positive,neutral,"the given text mentions the delivery of huge bridge girders from a finnish plant to a site in ylivieska, finland",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"Among other movers, Oracle fell 9.4% as the cloud services provider forecast third-quarter revenue below estimates on slowing demand for its cloud service.",positive,negative,negative,the given text is a financial news article about oracle's third-quarter earnings report,negative,negative,negative,negative,negative,negative
+sentiment_analysis,'Unfit' Uber stripped of London license #economy #MarketScreener https://t.co/wgqFijpV50 https://t.co/clmEwq2cJK,bearish,bearish,bearish,"'unfit' uber has been stripped of its license to operate in london, following a series of safety concerns and allegations of poor service",neutral,neutral,bearish,bearish,bearish,bearish
+sentiment_analysis,The Russian cybercriminal group Evil Corp. allegedly stole more than $100 million from banks using malicious soft https://t.co/gRZYGZWyPh,neutral,bearish,bearish,"according to the given material, the russian cybercriminal group evil corp",neutral,bearish,bearish,negative,bearish,bearish
+sentiment_analysis,The company recently named a three-person interim board and added Microsoft as a nonvoting observer.,neutral,neutral,neutral,the given text mentions that the company recently named a three-person interim board and added microsoft as a nonvoting observer,neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"Mr. Atul Chopra , Chief Operating Officer & President , Tecnotree elaborated '' I am eager to see the continued success of the former Tecnomen , bringing Lifetree product to MENA , under the Tecnotree umbrella .",neutral,positive,positive,mr,neutral,neutral,positive,positive,positive,positive
+sentiment_analysis,$WIRES: On The Wires https://t.co/uMPdDeNsVb,neutral,bearish,neutral,"response: based on the given text, ""on the wires"" is a news website that covers the latest developments in the tech industry",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,"Disinflation will continue to be interesting to markets, but at some point investors will start focusing on growth dynamics once more, said Kieran Curtis, director of investment at Abrdn in London.",negative,neutral,neutral,"kieran curtis, director of investment at abrdn, stated that disinflation will continue to be interesting to markets, but at some point",neutral,neutral,neutral,neutral,neutral,neutral
+sentiment_analysis,Banca Monte dei Paschi di Siena S.p.A. reports FY results,neutral,bearish,neutral,banca monte dei paschi di siena s,neutral,bearish,neutral,neutral,neutral,neutral
+sentiment_analysis,"IBM: one free cloud (and a free ton of copper) with every purchase of cloud
+
+what happens to AWS margins now?",neutral,bearish,neutral,ibm's announcement of a free cloud (and a free ton of copper) with every purchase of cloud has not affected aws margins,neutral,neutral,neutral,neutral,bearish,bearish
+sentiment_analysis,Aggressive monetary policy tightening that pushed interest rates to a 22-year high is also opening new opportunities for investors to find higher returns elsewhere.,negative,positive,positive,positive,neutral,positive,positive,neutral,positive,positive
+sentiment_analysis,$SPY weak close,negative,negative,negative,response: the given financial text mentions a weak close for the spy stock,negative,negative,negative,negative,negative,negative
+sentiment_analysis,"In contrast to the bleak assessment of Chinese corporate debt, SC Lowy is notably more upbeat about the prospect of private credit in Asia.",negative,positive,positive,"yes, that's correct",neutral,neutral,positive,positive,positive,positive
+sentiment_analysis,"It isnt clear how this will be met, and the COP28 agreement doesnt make much progress towards it.",positive,negative,negative,the given text does not mention any specific agreement or commitment made by the cop28 summit,neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,"Earlier this year, the Chinese entity itself let go over over 100 employees, most of them working in the research and development unit to create new chip technology for the local market, the people said.",neutral,negative,negative,"the given text mentions that the chinese entity let go over 100 employees, most of them working in the research and development unit to create new chip technology",neutral,neutral,negative,negative,negative,negative
+sentiment_analysis,"""We expect the trend to continue in 2024 and that consolidation will put more assets into the market as portfolios are optimized creating growth opportunities for companies across the size spectrum,"" said Jeff Robertson, managing director with Water Tower Research, in a note to investors.",negative,positive,positive,"based on the given text, ""we expect the trend to continue in 2024 and that consolidation will put more assets into the",neutral,neutral,positive,positive,positive,positive
+topic_classification,Emera Teleconference on August 10 to Discuss Q2 2022 Results  https://t.co/KoJxf8sSP9  https://t.co/n7VzfukXWf,earnings,company | product news,earnings,the tweet from emera teleconference on august 10 to discuss q2 2022 results is available on twitter,company | product news,earnings,earnings,earnings,earnings,earnings
+topic_classification,"Feds say 2 NY residents used Trump fundraiser, photo in $27M investment scam  https://t.co/5EobtnCBTT",legal | regulation,fed | central banks,general news | opinion,"the article ""feds say 2 ny residents used trump fundraiser, photo in $27m investment scam"" published on the website the",news,macro,legal | regulation,legal | regulation,legal | regulation,legal | regulation
+topic_classification,"TAP, TAP, TAP, 21-ema broken across the board; $SPY $QQQ $DIA $XLF  A little follow-through instead of a gap-up would be grrrreat.  https://t.co/TZDmGQBbGu",stock commentary,analyst update,general news | opinion,"tap, tap, tap, 21-ema broken across the board; $spy $qqq $dia $xl",stock commentary,stock commentary,stock commentary,markets,stock movement,stock movement
+topic_classification,Electricity use in Texas soared to a record high for the ninth time this year as extreme heat and the rapidly growing local economy tests the states grid  https://t.co/bCu6ICNwdz,macro,general news | opinion,energy | oil,i do not have access to real-time news updates,macro,macro,energy | oil,energy | oil,energy | oil,macro
+topic_classification,$WIT - Wipro Limited 2023 Q1 - Results - Earnings Call Presentation.  https://t.co/ByLaADsRLA #markets #economy #stocks,earnings,earnings,earnings,earnings,earnings,earnings,earnings,earnings,earnings,earnings
+topic_classification,Ex-Trump adviser Bannon says he is willing to testify to January 6 panel  https://t.co/ZQ9t8OmEe5,politics,general news | opinion,general news | opinion,"according to the given tweet, former white house adviser steve bannon has stated that he is willing to testify to the january 6 panel",politics,politics,politics,politics,politics,politics
+topic_classification,$GBX - Analysts defend Greenbrier despite post-earnings plunge  https://t.co/wBazHL2BWu,analyst update,analyst update,analyst update,the tweet you provided is a financial analyst categorizing tweets into specific financial topics,analyst update,stock commentary,analyst update,analyst update,analyst update,analyst update
+topic_classification,"Abu Dhabi Investment Authority, an $829 billion sovereign wealth fund, overhauls its internal structure and processes and redefines how it takes future investment decisions  https://t.co/gaw1tul7Fw",company | product news,company | product news,financials,"the tweet from @financialpost mentions abu dhabi investment authority (adia), an $829 billion sover",company | product news,company | product news,m&a | investments,m&a | investments,m&a | investments,m&a | investments
+topic_classification,U.S. federal budget deficit widens to $89B in June  https://t.co/zRySPeRuFT,macro,earnings,financials,the u,macro,macro,macro,macro,macro,macro
+topic_classification,Eurozone Deposit Facility Rate Jul 21: 0.000% (est -0.250%; prev -0.500%)  - Eurozone Main Refinancing Rate Jul 21: 0.500% (est 0.250%; prev 0.000%)  - Eurozone Marginal Lending Facility Jul 21: 0.750% (est 0.500%; prev 0.250%),fed | central banks,fed | central banks,currencies,"the eurozone deposit facility rate and eurozone main refinancing rate are financial topics, and the eurozone marginal lending fac",macro,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,$MITT - Keefe Bruyette analyst downgrades AG Mortgage Investment Trust over sector concerns  https://t.co/jxSU3dUoB9,analyst update,analyst update,analyst update,"response: the tweet ""mitt - keefe bruyette analyst downgrades ag mortgage investment trust over sector concerns"" is",analyst update,analyst update,analyst update,analyst update,analyst update,analyst update
+topic_classification,$AEI loading up some for next week.... pennies are getting hot again and this one has a beautiful bottom chart. Swing add,stock commentary,stock commentary,stock movement,i do not have access to real-time market data or trading information,stock commentary,stock commentary,stock commentary,stock commentary,stock movement,stock movement
+topic_classification,From Breakingviews - Draghis exit is bad news for Italy and the euro  https://t.co/HaGETzGruu,general news | opinion,general news | opinion,general news | opinion,from breakingviews - draghis exit is bad news for italy and the euro:,macro,politics,politics,politics,fed | central banks,fed | central banks
+topic_classification,American Airlines forecasts profit in third quarter thanks to rebound in travel and fares  https://t.co/atKhtfHTm5,financials,analyst update,earnings,"american airlines has forecasted a profit in the third quarter of 2021, thanks to a rebound in travel and fares",analyst update,analyst update,earnings,earnings,earnings,earnings
+topic_classification,"Bidens economic approval rating falls to new low on fear about inflation, CNBC survey finds  https://t.co/Pz6gBpZaEw",politics,earnings,general news | opinion,"based on the given tweet, the biden economic approval rating has fallen to a new low on fear about inflation, as measured by a c",macro,macro,politics,politics,macro,general news | opinion
+topic_classification,A potentially record-breaking heatwave is heaping more chaos on an already broken Britain  https://t.co/YYec8f7wQn,general news | opinion,general news | opinion,general news | opinion,"the article ""a potentially record-breaking heatwave is heaping more chaos on an already broken britain"" discusses the potential impact of a heatwave",macro,macro,general news | opinion,general news | opinion,general news | opinion,general news | opinion
+topic_classification,SHAREHOLDER ACTION REMINDER: The Schall Law Firm Encourages Purchasers of Celsius Network LLCs Financial Products with Losses to Contact the Firm  https://t.co/2sFyD7h9k2  https://t.co/kEjp1RWJuE,legal | regulation,company | product news,general news | opinion,"the schall law firm, a national shareholder rights litigation firm, reminds investors that they have until january 21, 2",stock commentary,stock commentary,legal | regulation,legal | regulation,legal | regulation,legal | regulation
+topic_classification,"Wheat futures wiped out their gains for the year in Chicago, as prospects for weaker demand offset supply worries exacerbated by Russias invasion of Ukraine  https://t.co/qbXug3K3fi",macro,commodities,currencies,"the tweet from the source mentions the prospects for weaker demand for wheat in the coming months, which is a factor that has contributed to the w",macro,macro,energy | oil,markets,markets,markets
+topic_classification,Cathie Woods $ARKK ETF is set to liquidate its transparency ETF. @alexandraandthecity explains:  https://t.co/PTJ6hjO7JF,company | product news,etf | mutual funds,stock movement,"alexandra and the city is a financial news and analysis website that provides insights and analysis on the stock market, including the liquidation of cathie wood",stock commentary,stock commentary,stock commentary,company | product news,company | product news,company | product news
+topic_classification,"BREAKING: The ECB raises interest rates by 50 basis points, the first hike in 11 years, joining global peers in confronting a historic spike in inflation  https://t.co/a3Or4LLVOr",fed | central banks,fed | central banks,fed | central banks,"based on the tweet, the ecb has raised interest rates by 50 basis points, which is the first hike in 11 years",fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,Maryland Rep. Jamie Raskin says Trumps Dec. 19 tweet motivated the Oathkeepers and Proud Boys to work together and coordinate their activities  https://t.co/GR4ebnayNb  https://t.co/BeprPDIdJ3,politics,general news | opinion,general news | opinion,maryland rep,politics,politics,politics,politics,politics,politics
+topic_classification,Clean Harbors to Announce Second-Quarter 2022 Financial Results on August 3  https://t.co/6aPlRBkXm6,earnings,earnings,earnings,"yes, clean harbors, inc",earnings,earnings,earnings,earnings,earnings,earnings
+topic_classification,Activist hedge fund Elliott Management has amassed a stake of more than 9% in Pinterest  https://t.co/r5tu9ULifE,m&a | investments,company | product news,company | product news,"elliott management, an activist hedge fund, has acquired a stake of more than 9% in pinterest",company | product news,company | product news,m&a | investments,m&a | investments,m&a | investments,m&a | investments
+topic_classification,Russia's oil deliveries to China and India are 30% below peak  https://t.co/MlHiT9gA0I  https://t.co/1dCU0abF36,energy | oil,energy | oil,energy | oil,"according to the given tweet, russia's oil deliveries to china and india are 30% below peak levels",energy | oil,macro,energy | oil,energy | oil,energy | oil,energy | oil
+topic_classification,FED'S BARKIN: FED HAS THE TOOLS AND THE CREDIBILITY TO GET INFLATION UNDER CONTROL,fed | central banks,fed | central banks,fed | central banks,"the given tweet ""fed's barkin: fed has the tools and the credibility to get",fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,$ALRS - Alerus Financial appoints Jon Hendry as chief technology officer  https://t.co/89IorntBi3,personnel change,company | product news,company | product news,"the tweet ""alerus financial appoints jon hendry as chief technology officer"" is categorized as a financial topic, specifically as a company",company | product news,company | product news,personnel change,personnel change,personnel change,personnel change
+topic_classification,$MULN - Mullen Automotive signs agreement with Amazon's delivery partner for EV cargo vans  https://t.co/kAJdqEcRE0,company | product news,company | product news,company | product news,i don't have access to real-time news updates,company | product news,company | product news,company | product news,company | product news,company | product news,company | product news
+topic_classification,Higher tax revenues and the phasing out of pandemic-relief spending chopped the US budget deficit by a record $1.7 trillion in the first nine months of the fiscal year  https://t.co/XhxaxxASGS,macro,fed | central banks,financials,"the tweet provided the details of the us budget deficit for the first nine months of fiscal year 2021, which was $1",macro,macro,macro,macro,macro,macro
+topic_classification,The devil will be in the detail when ECB President Christine Lagarde presents a new market-calming measure to investors  https://t.co/zBdc9QF3kO,fed | central banks,analyst update,fed | central banks,the article discusses the upcoming ecb president christine lagarde's presentation of a new market-calming measure to investors,macro,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,Upland Software to Release Second Quarter Financial Results on August 3  https://t.co/PMDeGXc301  https://t.co/0c6y1br9KR,earnings,earnings,earnings,"upland software, a provider of software solutions for the insurance industry, will release its second quarter financial results on august 3",company | product news,earnings,earnings,earnings,earnings,earnings
+topic_classification,"@dshamanaman @I_MT978 Looks like $TWTR got it, thanks Dave!",stock commentary,stock commentary,general news | opinion,"yes, $twtr got it correctly",stock commentary,stock commentary,stock commentary,general news | opinion,company | product news,stock movement
+topic_classification,Hildred Capital Management Appoints Orle Mulamekic Managing Director and Chief Financial Officer  https://t.co/F50BAkGd0e  https://t.co/Zf6Pj6eKJI,personnel change,company | product news,personnel change,hildred capital management has appointed orle mulamekic as managing director and chief financial officer,company | product news,company | product news,personnel change,personnel change,personnel change,personnel change
+topic_classification,A startup wants to give workers with wanderlust (and disposable income) a taste of the van life with RV camps that resemble a WeWork  https://t.co/BmsxeASvyp,general news | opinion,company | product news,general news | opinion,the tweet you provided is a news article about a startup that is offering rv camps that resemble a wework,company | product news,company | product news,company | product news,company | product news,general news | opinion,company | product news
+topic_classification,"Indonesia's central bank keeps its benchmark rate unchanged to foster economic growth, as it sits out the global shift toward fighting inflation with tighter monetary policies  https://t.co/PawY8ySNB5",fed | central banks,fed | central banks,fed | central banks,"the tweet from indonesia's central bank, bank indonesia, is categorized into the following topics:",fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,The former Anglo American CEO is talking to private equity firms about ways to invest in the mining sector as the energy transition gathers pace  https://t.co/GZjUKHHFM9,general news | opinion,company | product news,energy | oil,the tweet from the former anglo american ceo is about a potential investment by private equity firms in the mining sector as the energy transition,company | product news,company | product news,m&a | investments,m&a | investments,m&a | investments,m&a | investments
+topic_classification,"$JNJ (+0.9% pre) Johnson &amp; Johnson stock gains after profit and sales beat expectations, while full-year outlook was cut - MW   https://t.co/Rf0OhCuNVg",stock movement,earnings,earnings,"the tweet ""jnj (+0",stock commentary,stock commentary,earnings,earnings,earnings,earnings
+topic_classification,Global Partners Announces Cash Distributions on Series A and B Preferred Units  https://t.co/RTiAtcKoLg  https://t.co/sqwpeUzPBF,dividend,company | product news,dividend,global partners announces cash distributions on series a and b preferred units:,company | product news,company | product news,dividend,dividend,dividend,dividend
+topic_classification,"So long as underlying inflation is high, the Fed is not your friend.  https://t.co/qXKyuRTQSM",fed | central banks,fed | central banks,fed | central banks,"yes, that's correct",fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks,fed | central banks
+topic_classification,ProducePay and ALLCOT to Launch Industry-First Carbon Offset Program For Produce Growers  https://t.co/iTgKl9T6TK  https://t.co/ycl3OCtiMI,company | product news,company | product news,general news | opinion,producepay and allcot have announced the launch of a new industry-first carbon offset program for produce growers,company | product news,news and views,m&a | investments,company | product news,company | product news,company | product news
+topic_classification,$LC - LendingClub: The Risks And What To Expect.  https://t.co/iIrq5Q4FRu #investing #stocks #stockmarket,stock commentary,analyst update,stock movement,"the tweet ""lc - lendingclub: the risks and what to expect",company | product news,company | product news,stock commentary,stock commentary,stock commentary,stock commentary
+topic_classification,The Honest Company Launches at Walmart to Expand U.S. Distribution  https://t.co/NKAXw625Tb  https://t.co/BHyPiYY4P0,company | product news,company | product news,company | product news,"the honest company, a popular eco-friendly and organic personal care brand, has launched at walmart to expand its u",company | product news,company | product news,company | product news,company | product news,company | product news,company | product news
+topic_classification,"FRONTLINE INVESTOR ALERT by the Former Attorney General of Louisiana: Kahn Swick &amp; Foti, LLC Investigates Merger of Frontline Ltd. - FRO  https://t.co/2rjMv08iE4  https://t.co/No3lc3g5n4",legal | regulation,analyst update,legal | regulation,"frontline investor alert by the former attorney general of louisiana: kahn swick &amp; foti, llc",company | product news,company | product news,m&a | investments,m&a | investments,m&a | investments,legal | regulation
+topic_classification,The US has put a simmering trade spat over fertilizer imports on ice  https://t.co/VatN1HV2CP,macro,general news | opinion,general news | opinion,the us has put a simmering trade spat over fertilizer imports on ice by signing a deal with china to reduce the amount of us fertil,macro,macro,politics,legal | regulation,general news | opinion,general news | opinion
+topic_classification,Economists: 'We will see some relief' from soaring inflation  https://t.co/vOR3Vtlk4z by @daniromerotv  https://t.co/A4qwNsltZI,macro,analyst update,macro,economists: 'we will see some relief' from soaring inflation by @daniromerotv is a tweet from the twitter account of,macro,macro,macro,macro,macro,macro
+topic_classification,$EHAB - Enhabit: A Chip Off The Old Stock.  https://t.co/jV6NEVFzwh #economy #markets #stocks,stock commentary,stock commentary,stock movement,"the tweet ""ehab - enhabit: a chip off the old stock",stock commentary,stock commentary,stock commentary,stock commentary,stock commentary,stock commentary
+topic_classification,Deepening inversion of Treasury yield curve is `getting harder to dismiss  https://t.co/70WOuEDrgZ,treasuries | corporate debt,treasuries | corporate debt,currencies,"the tweet you provided, ""deepening inversion of treasury yield curve is getting harder to dismiss  https://t",macro,macro,treasuries | corporate debt,treasuries | corporate debt,treasuries | corporate debt,treasuries | corporate debt
+topic_classification,"Goldman Sachs CEO: Market Environment Has Become More Complicated, Inflation Is Deeply Entrenched In Economy",macro,analyst update,macro,goldman sachs ceo david solomon has stated that the market environment has become more complex and inflation is deeply entrenched in the economy,macro,macro,macro,macro,macro,macro
+topic_classification,$SNDL - Sundial Growers whipsaws ahead of shareholder meeting on reverse stock split  https://t.co/7BoKLTfvoh,company | product news,company | product news,stock movement,"the tweet from the financial analyst categorizing tweets into specific financial topics is ""sndl - sundial growers whipsaws ahead of",company | product news,stock commentary,stock commentary,stock movement,stock movement,stock movement
+topic_classification,$TOL - Toll Brothers: A Luxury Builder At A Bargain Price.  https://t.co/7hqW4NuyEF #finance #investing #business,stock commentary,company | product news,stock commentary,classification: finance,stock commentary,stock commentary,stock commentary,stock commentary,company | product news,stock commentary
+topic_classification,$TSM - Buy Taiwan Semiconductor: Too Oversold.  https://t.co/R9WHr6R0pO #finance #economy #investing,stock commentary,company | product news,stock commentary,"the tweet ""too oversold"" is categorized into the topic ""finance"" based on the financial analyst's classification system",stock commentary,stock commentary,stock commentary,stock commentary,stock commentary,stock commentary
+topic_classification,"$FBSI - First Bancshares GAAP EPS of $0.57, revenue of $4.77M  https://t.co/mx7wRva5Ai",financials,company | product news,earnings,i do not have access to real-time financial data,company | product news,earnings,earnings,earnings,earnings,earnings
+topic_classification,Oil prices tumble more than $2 ahead of potential large U.S. rate hike - SI   https://t.co/PH0NOSlv6c,energy | oil,energy | oil,energy | oil,"the article ""oil prices tumble more than $2 ahead of potential large u",macro,macro,energy | oil,energy | oil,energy | oil,energy | oil
+topic_classification,"Watch List, 7/17: $VRTX $UNH $UTHR $HALO $SWAV $LNTH $CELH $LI  Charts courtesy of @MarketSmith",stock commentary,company | product news,general news | opinion,here are the charts for the stocks mentioned in the given text:,stock commentary,stock commentary,stock commentary,stock commentary,stock movement,markets
+topic_classification,"@NFTpfpPurchaser IBM results were solid, LMT were ugly - so yea, would still delineate between good./bad results being sold",stock commentary,analyst update,analyst update,"yes, you can categorize ibm's and lmt's results as ""good"" and ""bad"" based on the tweet you provided",stock commentary,stock commentary,stock commentary,earnings,earnings,earnings
+topic_classification,#Consumerdiscretionary sector outperforms despite sector lags $XLY $PHM $DHI $LEN $MCD $SPY $QQQ $DIA $SPX $COMPQ $DJIA  https://t.co/LzEmmm8k9g #economy #stockmarket,markets,stock commentary,stock movement,"to classify the tweet into the ""consumerdiscretionary sector outperforms despite sector lags"" topic, you can use the following",macro,macro,markets,markets,markets,markets
+topic_classification,U.S. stocks fell as earnings season is set to kick off this week and investors worried about the impact of inflation on corporate profits  https://t.co/FFQUUXyFHW,markets,earnings,stock movement,earnings,macro,stock commentary,markets,markets,earnings,markets
+topic_classification,$VRRM (+4.4% pre) Verra Mobility (VRRM) Raises FY22 Guidance - SI   https://t.co/d1Y2gWqVrr,stock movement,company | product news,earnings,"the tweet ""verra mobility (vrrm) raises fy22 guidance - si"" is categorized as",company | product news,earnings,earnings,earnings,company | product news,earnings
+topic_classification,"India is considering lowering the recently-implemented windfall tax as profits of fuel exporters and oil producers are dwindling due to the crash in global crude prices, sources say  https://t.co/11zOlpy3FD",macro,oil,currencies,the tweet mentions india considering lowering the recently-implemented windfall tax as profits of fuel exporters and oil producers are dwind,macro,macro,energy | oil,energy | oil,energy | oil,legal | regulation
+topic_classification,RapidAPI Establishes European Headquarters with New Berlin Office  https://t.co/YF8EikPgi1  https://t.co/ljBOt8b2y7,company | product news,company | product news,general news | opinion,"rapidapi, a leading api management platform, has established a new european headquarters in berlin, germany",company | product news,company | product news,company | product news,company | product news,company | product news,company | product news
+topic_classification,Right Networks Expands Leadership Team as Company Experiences Record Growth   https://t.co/J4gktsNWux  https://t.co/vVAu5hhlvP,personnel change,company | product news,company | product news,"the article ""right networks expands leadership team as company experiences record growth"" published on the website of the company right networks",company | product news,company | product news,personnel change,company | product news,personnel change,personnel change
+topic_classification,Democratic senators asked online education companies not to give law enforcement any student data relating to abortion  https://t.co/ajd4ZMiHEi,politics,company | product news,general news | opinion,the tweet in question is a news article about a group of democratic senators asking online education companies not to give law enforcement any student data relating to,company | product news,company | product news,legal | regulation,legal | regulation,politics,legal | regulation
+topic_classification,"$TRV - Travelers Q2 earnings decline on higher catastrophe losses, lower investment income  https://t.co/LusaNoGo3b",financials,earnings,earnings,earnings,earnings,earnings,earnings,earnings,earnings,earnings
+topic_classification,"In China, the government usually gets what it wants. That's what made Beijing's vaccine mandate reversal so interesting  https://t.co/HQ52EWxvjK",general news | opinion,general news | opinion,general news | opinion,"yes, that's correct",macro,macro,politics,politics,politics,general news | opinion
+topic_classification,Reports Italys Draghi Will Resign - RTRS Citing Govt Statement    $EUR,fed | central banks,general news | opinion,general news | opinion,"according to a report by reuters citing a government statement, italian central bank governor ignazio visco has announced that he will resign from",macro,fed | central banks,politics,politics,politics,politics
+topic_classification,Esri Launches Indoor Positioning System for Facility Wayfinding  https://t.co/uSWeV8TUoH  https://t.co/KaUrIMqCNd,company | product news,company | product news,general news | opinion,"esri, a global mapping and location technology company, has launched an indoor positioning system (ips) for facility wayfinding",company | product news,company | product news,company | product news,company | product news,company | product news,company | product news
+topic_classification,"WSJ reporting $NCR in talks to be sold to PE-firm Veritas, a day after 20,000 August 31/38 call spreads bought to open for 2.30  https://t.co/mJWBckEHYD",m&a | investments,company | product news,general news | opinion,wsj reporting $ncr in talks to be sold to pe-firm veritas is referring to the news that the company is in talks,company | product news,stock commentary,m&a | investments,m&a | investments,m&a | investments,m&a | investments
+yes_no_question,"Gold prices edge up as easing trade concerns hurt dollar
+Does the news headline talk about price staying constant? Yes or No? No
+
+Gold extends gains on EU debt hopes
+Does the news headline compare gold with any other asset? Yes or No? No
+
+sell gold on every rally: anand rathi commodities
+Does the news headline talk about a general event (apart from prices) in the past? Yes or No? Yes
+
+bnp paribas trims 2013 gold forecast
+Does the news headline talk about price going down? Yes or No? No
+
+gold futures end higher; copper up 1.1%
+Does the news headline talk about price staying constant? Yes or No? No
+
+august gold gains $13.70, or 1.5%, to $942/oz on nymex
+Does the news headline talk about price in the past? Yes or No?",yes,yes,no,no,yes,yes,yes,yes,yes,no
+yes_no_question,"Headline: august gold closes at $933.60/oz, down $12.90, on nymex
+Question: Does the news headline talk about price in the future? No
+
+Headline: Gold prices to trade lower today: Angel Commodities
+Question: Does the news headline talk about price in the future? Yes
+
+Headline: goldman ups 12-month gold price forecast to $1,650
+Question: Does the news headline talk about price? Yes
+
+Headline: freeport-mcmoran copper & gold profit doubles
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: france : macron tries to take uk's gold crown as historic rivalry is reborn
+Question: Does the news headline talk about price in the past? No
+
+Headline: april gold down $1.60, or 0.1%, at $1,604.50/oz
+Question: Does the news headline talk about price in the past?",yes,yes,no,no,yes,yes,yes,yes,yes,yes
+yes_no_question,"gold pushes above $1,300 as dollar eases ahead of ecb policy update
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+bulls overcoming hurdle, gold aims high: sharekhan
+Q: Does the news headline compare gold with any other asset? No
+
+gold closes 0.2% lower at $1,360.40 an ounce
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+gold ends at lowest level in over 2 weeks as dollar strengthens
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+gold dips as dollar gains ahead of fed statement
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Gold futures fall more than 1% for the week, down a second week in a row
+Q: Does the news headline talk about price going up?",no,yes,no,yes,yes,no,no,no,no,no
+yes_no_question,"aj bell : gold shares cheaper than bullion
+Q: Does the news headline talk about price in the past? No
+
+feb. gold falls $4 to $631.90/oz in ny
+Q: Does the news headline talk about price staying constant? No
+
+Gold futures touches all-time high
+Q: Does the news headline talk about price going down? No
+
+germany : why gold market in germany is thriving
+Q: Does the news headline compare gold with any other asset? No
+
+Gold prices log worst monthly loss since June 2013
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+feb. gold settles at $1,247.40/oz, down $2.60, or 0.2%
+Q: Does the news headline talk about price in the past?",yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Read this headline and answer the question
+gold prices lower ahead of auction
+Does the news headline talk about a general event (apart from prices) in the future? No
+
+Read this headline and answer the question
+Commodities - Gold Prices Hold Steady Ahead of U.S. Inflation Data
+Does the news headline talk about price going down? No
+
+Read this headline and answer the question
+Gold futures near 4-month lows, U.S. data in focus
+Does the news headline talk about price going down? Yes
+
+Read this headline and answer the question
+gold hits 1-month low on dollar, economic worries
+Does the news headline talk about price? Yes
+
+Read this headline and answer the question
+gold down modestly; silver at 30-month high
+Does the news headline talk about a general event (apart from prices) in the future? No
+
+Read this headline and answer the question
+dec. gold falls $6.70 to $714/oz in morning trading
+Does the news headline talk about price going down?",yes,yes,no,no,yes,yes,yes,yes,yes,yes
+yes_no_question,"Read this headline and answer the question
+goldman sachs cuts gold outlook, sees growing risk
+Does the news headline talk about price? No
+
+Read this headline and answer the question
+gold closes down 0.2% at $835.20 an ounce; up 0.2% in week
+Does the news headline talk about price in the future? No
+
+Read this headline and answer the question
+Gold firm as growth concerns, US govt shutdown drag dollar
+Does the news headline talk about price in the future? No
+
+Read this headline and answer the question
+aug. gold up $6.20, or 0.5%, to end at $1,260.10/oz
+Does the news headline compare gold with any other asset? No
+
+Read this headline and answer the question
+gold prices up as stock market falters
+Does the news headline talk about price going up? Yes
+
+Read this headline and answer the question
+gold, silver turn weak on global cues, sluggish demand
+Does the news headline talk about price going down?",yes,yes,no,yes,no,no,yes,yes,yes,yes
+yes_no_question,"Gold prices add to slight decline after PPI
+Q: Does the news headline talk about price in the past? Yes
+
+august gold down $1.50, or 0.1%, to settle at $1,239.70/oz
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+august gold marks highest closing level since may 15
+Q: Does the news headline talk about price staying constant? No
+
+gold swerves between gains and losses; at $1,802
+Q: Does the news headline talk about price in the past? Yes
+
+gold futures gain rs 124 on global cues
+Q: Does the news headline talk about price in the past? Yes
+
+Gold prices mark largest one-day loss in nearly 6 weeks
+Q: Does the news headline talk about price in the past?",yes,yes,no,no,yes,yes,yes,yes,yes,yes
+yes_no_question,"feb gold trades modestly higher in late morning dealings
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+gold futures up on firm asian cues
+Question: Does the news headline talk about price staying constant?
+Answer: No
+
+gold at highest since may 1 on political uncertainty, dollar
+Question: Does the news headline talk about a general event (apart from prices) in the future?
+Answer: No
+
+gold, silver futures down sharply after end of fed qe
+Question: Does the news headline talk about price?
+Answer: Yes
+
+peltz's trian buys pepsi, sells gold
+Question: Does the news headline talk about price in the past?
+Answer: No
+
+gold futures close 5.3% higher on day, up 1.1% on week
+Question: Does the news headline talk about price staying constant?
+Answer:",no,no,no,no,no,yes,no,no,no,no
+yes_no_question,"Headline: ""losses in oil, gold futures intensify as dollar gains more ground"" Now answer this question: Does the news headline talk about price going down? Yes
+
+Headline: ""gold scores gain for second session in a row"" Now answer this question: Does the news headline compare gold with any other asset? No
+
+Headline: ""gold jumps to record high on weak dollar; silver surges"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: ""Antofagasta copper, gold production rises"" Now answer this question: Does the news headline talk about price in the future? Yes
+
+Headline: ""late-hour selloff sends gold to 5-week low"" Now answer this question: Does the news headline talk about price in the past? Yes
+
+Headline: ""gold closes 0.5% down at $1350.60 an ounce"" Now answer this question: Does the news headline talk about price going down?",yes,yes,no,"all the given headlines except for ""gold scores gain for second session in a row"" and ""gold jumps to record high on weak dollar",yes,yes,yes,yes,yes,yes
+yes_no_question,"2011: gold, silver touch all-time highs amid economic turmoil and rising inflation
+Question: Does the news headline talk about a general event (apart from prices) in the future?
+Answer: No
+
+Gold prices pare some of their earlier gains
+Question: Does the news headline talk about price in the past?
+Answer: Yes
+
+metals focus : rising silver prices outperforming gold
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer: No
+
+gold ends lower after fed__ __wist_ decision
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer: No
+
+Gold moves lower in electronic trade after Fed decision to raise interest rates
+Question: Does the news headline talk about price?
+Answer: Yes
+
+Gold valued at over Rs 50 lakh seized in 5 separate cases
+Question: Does the news headline talk about a general event (apart from prices) in the future?
+Answer:",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Given the headline ""Gold futures turn modestly lower on Comex"", what is the answer to the question ""Does the news headline talk about price?"" Yes
+
+Given the headline ""Gold, silver dip further on weak global cues"", what is the answer to the question ""Does the news headline talk about price in the future?"" No
+
+Given the headline ""gold futures end sharply lower, as dollar rallies"", what is the answer to the question ""Does the news headline talk about a general event (apart from prices) in the past?"" No
+
+Given the headline ""Gold marks highest settlement in a month, up over 2% for the week"", what is the answer to the question ""Does the news headline talk about price going up?"" Yes
+
+Given the headline ""mcx gold february'13 contract gains"", what is the answer to the question ""Does the news headline talk about price?"" Yes
+
+Given the headline ""it took only 10 minutes to send gold and silver prices soaring"", what is the answer to the question ""Does the news headline compare gold with any other asset?""",yes,no,no,no,no,no,no,yes,no,no
+yes_no_question,"Answer a question about this headline:
+Gold hits 7-week low as dollar firms, Treasury yields climb
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+geopolitical risk highest __n four decades_ _ gold demand in germany and globally to remain robust
+Does the news headline talk about price going down?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+italy : will italy sink the eu and boost gold?
+Does the news headline talk about price?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Commodity outlook: Gold has stiff resistance at Rs 29,665 level
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+august gold gains $9.50, or 0.7%, to $1,368/oz
+Does the news headline talk about price?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+gold extends losses to third session
+Does the news headline talk about price in the future?
+Options:
+- Yes
+- No",no,no,no,no,no,no,no,no,1,no
+yes_no_question,"Please answer a question about the following headline: ""spot gold bid at $415.80 an ounce, up 10c - kitco""
+Does the news headline talk about price going up? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold notches back-to-back gain amid pullback in dollar, bond yields""
+Does the news headline talk about price? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold futures gain, turn higher for the week""
+Does the news headline talk about a general event (apart from prices) in the future? No or Yes? No
+
+Please answer a question about the following headline: ""dec. gold rises 2% to $997.70 an ounce""
+Does the news headline talk about price staying constant? No or Yes? No
+
+Please answer a question about the following headline: ""mcx goldpetal january contract rises""
+Does the news headline talk about a general event (apart from prices) in the past? No or Yes? No
+
+Please answer a question about the following headline: ""glamis: project gold reserves more than double to 9.98m ozs""
+Does the news headline talk about price going up? No or Yes?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Gold rate today: Gold, silver up in morning deals
+Question: Does the news headline talk about price in the past?
+Answer: Yes
+
+Gold bounces off 5-1/2-month low on physical buying
+Question: Does the news headline talk about price staying constant?
+Answer: No
+
+gold has best monthly performance since nov. 2009
+Question: Does the news headline talk about price?
+Answer: Yes
+
+gold prices surge above 3-three week highs amid dollar weakness
+Question: Does the news headline talk about price going up?
+Answer: Yes
+
+gold futures rise on further dollar weakness
+Question: Does the news headline talk about price going up?
+Answer: Yes
+
+gold, oil keep advance after consumer confidence
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer:",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"gold prices move higher after u.s. data disappoints
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Gold rallies to Rs 30,250; silver gains by Rs 250 per kg
+Q: Does the news headline compare gold with any other asset? Yes
+
+gold imports shrink 30.5% to $15.7 bn in apr-nov
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+gold recovers on demand from jewellers, global cues
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+gold prices hinges on fears of global recession
+Q: Does the news headline talk about price in the past? Yes
+
+Feb. gold settles at $1,165.80/oz, up $3.90, or 0.3%
+Q: Does the news headline talk about a general event (apart from prices) in the past?",no,no,no,yes,no,no,no,no,yes,yes
+yes_no_question,"""Gold eases on dollar strength ahead of ECB, US jobs data"" Does the news headline compare gold with any other asset? Yes
+
+""june gold closes at highest level since feb. 28"" Does the news headline compare gold with any other asset? No
+
+""buy mcx gold dec contract around rs 29880: naveen mathur"" Does the news headline talk about a general event (apart from prices) in the future? No
+
+""june gold last up $11.50, or 1.3%, at $869.50/oz"" Does the news headline talk about price going down? No
+
+""Gold prices to trade higher: Angel Commodities"" Does the news headline talk about price going up? Yes
+
+""gold futures fall over 1%, tracking drop in crude"" Does the news headline talk about price going down?",yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Please answer a question about the following headline: ""dec. gold trades at $1,346.20/oz, down from $1,348.80 settlement""
+Does the news headline talk about price going up? No or Yes? No
+
+Please answer a question about the following headline: ""silver tops rs 18,000/kg, but gold takes a break""
+Does the news headline talk about price staying constant? No or Yes? No
+
+Please answer a question about the following headline: ""gold price chart: find all the latest gold rate chart and news""
+Does the news headline talk about a general event (apart from prices) in the past? No or Yes? No
+
+Please answer a question about the following headline: ""Gold, silver prices slip on sluggish demand""
+Does the news headline compare gold with any other asset? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold may touch 4-year high on `gentle' fed""
+Does the news headline talk about a general event (apart from prices) in the past? No or Yes? No
+
+Please answer a question about the following headline: ""gold futures gain roughly 1% for the week""
+Does the news headline talk about a general event (apart from prices) in the future? No or Yes?",no,no,no,yes,no,no,no,no,yes,yes
+yes_no_question,"Please answer a question about the following headline: ""gold prices gain in asia as investors look for fresh cues on demand""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""gold futures up 0.3% on day, down 5% on month""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""Oil prices drop toward session lows, but gold trades near the day's highs""
+Does the news headline talk about price in the future? No or Yes? No
+
+Please answer a question about the following headline: ""Gold recovers to Rs 30,250 on spot demand""
+Does the news headline talk about price going up? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold closes lower after seesawing session""
+Does the news headline talk about price in the future? No or Yes? No
+
+Please answer a question about the following headline: ""gold suffers weakest third-quarter global demand in 8 years""
+Does the news headline talk about a general event (apart from prices) in the future? No or Yes?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Headline: ""will budget transform india from price taker to price setter in the gold market"" Now answer this question: Does the news headline talk about price in the past? Yes
+
+Headline: ""hold stocks of gold loan companies: sonam udasi, idbi capital"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: ""Timmins Gold upgraded to sector perform from underperform at RBC Capital"" Now answer this question: Does the news headline talk about price in the future? No
+
+Headline: ""gold may cool off around rs 27500: nirmal bang"" Now answer this question: Does the news headline talk about price going up? No
+
+Headline: ""Gold holds near 1-week high ahead of ECB, Ukraine in focus"" Now answer this question: Does the news headline talk about price in the past? Yes
+
+Headline: ""Gold settles lower as caution over the Fed caps upside"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the past?",no,no,no,no,no,no,yes,no,yes,yes
+yes_no_question,"Answer a question about this headline:
+Silver reclaims Rs 37,000-mark; gold holds steady
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Digital gold sellers hope trickle will become a rush
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold holds modest gain after retail sales, CPI
+Does the news headline compare gold with any other asset?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+gold rate today: track gold price in india and market outlook
+Does the news headline compare gold with any other asset?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold inches lower as dollar gains on strong US economic data
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+june gold down 0.9%, or $6, at $677.50/oz in ny
+Does the news headline talk about price going up?
+Options:
+- Yes
+- No",no,yes,no,no,no,no,no,no,1,1
+yes_no_question,"Answer a question about this headline:
+gold futures fall, hold recent trading range
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+denver gold forum : where does gold go from here?
+Does the news headline talk about price going up?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+MCX GOLDGUINEA Jan contract trades higher
+Does the news headline talk about price in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold prices to trade lower: Angel Commodities
+Does the news headline talk about price?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+Gold plummets as manufacturing gauge sparks dollar rally
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+feb gold closes at lowest level since nov 11
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"gold prices up in asia after fed chief views, japan, china shut
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+gold logs a gain as focus turns to u.s. presidential debate
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+Gold ends sharply higher as stocks, crude-oil futures tumble
+Question: Does the news headline compare gold with any other asset?
+Answer: Yes
+
+Gold settles lower, unable to shake off strengthening dollar
+Question: Does the news headline talk about price?
+Answer: Yes
+
+why silver could be the new gold
+Question: Does the news headline compare gold with any other asset?
+Answer: Yes
+
+gold futures suffer a loss of roughly 0.6% for the week
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer:",no,no,no,no,no,no,no,yes,yes,yes
+yes_no_question,"""june gold up $1.70 at $679.70/oz in last half hr of ny trade"" Answer this question: Does the news headline talk about price staying constant? No
+
+""gold futures tally fifth consecutive session of gains"" Answer this question: Does the news headline talk about price? Yes
+
+""Gold climbs as US-China trade picture deteriorates"" Answer this question: Does the news headline talk about price staying constant? No
+
+""gold closes above rs 18,000-level on strong global cues"" Answer this question: Does the news headline talk about price staying constant? No
+
+""gold tallies $13 gain in three sessions"" Answer this question: Does the news headline compare gold with any other asset? No
+
+""gold/silver ratio signals massive silver rally"" Answer this question: Does the news headline talk about price going down?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"gold gains on weaker dollar; markets brace for ecb decision
+Q: Does the news headline talk about price going up? Yes
+
+db cuts '12 gold forecast but sees rally in '13
+Q: Does the news headline talk about price going down? No
+
+african barrick gold up 3.8% after drilling update
+Q: Does the news headline talk about price staying constant? No
+
+dec. gold up $1.80 at $595.30/oz after $598 high
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+gold settles 1% lower at $1,210 an ounce
+Q: Does the news headline talk about price going up? No
+
+august gold tacks on a dime to settle at $1,242/oz
+Q: Does the news headline talk about price staying constant?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Headline: gold extends loss to second day after jobs data
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: Gold prices dip in Asia on profit taking
+Question: Does the news headline talk about price in the past? Yes
+
+Headline: etfs : funds add 27.6t of gold in january
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: gold futures close lower, but gain almost 11% year to date
+Question: Does the news headline talk about price staying constant? No
+
+Headline: united states all set to become biggest supplier of gold to india
+Question: Does the news headline talk about price in the future? No
+
+Headline: Gold holds losses after initial-jobless claims report
+Question: Does the news headline talk about price?",yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Please answer a question about the following headline: ""gold futures rebound, up 1.30% as re plunges to new low""
+Does the news headline talk about price in the past? No or Yes? Yes
+
+Please answer a question about the following headline: ""Gold prices settle at 2-week low, down about 1.9% for the week""
+Does the news headline talk about price? No or Yes? Yes
+
+Please answer a question about the following headline: ""aug. gold down $6.20, or 0.5%, to settle at $1,180.40/oz on comex""
+Does the news headline talk about price in the past? No or Yes? Yes
+
+Please answer a question about the following headline: ""oil, gold reverse course to trade lower""
+Does the news headline compare gold with any other asset? No or Yes? Yes
+
+Please answer a question about the following headline: ""Gold logs biggest one-day loss of the month, but holds above $1,200""
+Does the news headline talk about price going down? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold imports jump three-fold to usd 15 billion in april-august""
+Does the news headline talk about a general event (apart from prices) in the future? No or Yes?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Headline: Gold hits 1-week low on weak global cues
+Question: Does the news headline compare gold with any other asset? No
+
+Headline: russia dumps treasuries for gold
+Question: Does the news headline talk about price going down? No
+
+Headline: gold ends modestly higher, silver recoups losses
+Question: Does the news headline talk about price? Yes
+
+Headline: Gold eases as investors weigh Fed stimulus cut
+Question: Does the news headline talk about a general event (apart from prices) in the past? Yes
+
+Headline: gold slightly higher amid mixed trading in dollar
+Question: Does the news headline talk about price? Yes
+
+Headline: april gold slips by 0.4% at $1,319.80/oz.
+Question: Does the news headline talk about a general event (apart from prices) in the past?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Given the headline ""August gold settles at $1,265.70/oz, down $5.70, or 0.5%"", what is the answer to the question ""Does the news headline talk about price in the past?"" Yes
+
+Given the headline ""gold stocks lift on a weaker dollar"", what is the answer to the question ""Does the news headline compare gold with any other asset?"" Yes
+
+Given the headline ""gold logs a gain as focus turns to u.s. presidential debate"", what is the answer to the question ""Does the news headline talk about price going up?"" Yes
+
+Given the headline ""dec gold trades at $499.80/oz, up $5.20"", what is the answer to the question ""Does the news headline talk about a general event (apart from prices) in the past?"" No
+
+Given the headline ""Gold futures extend losses; down at Rs 27,637 per 10 gm"", what is the answer to the question ""Does the news headline talk about price in the future?"" No
+
+Given the headline ""gold futures rise above $1,600 an ounce"", what is the answer to the question ""Does the news headline talk about price going down?""",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"""Gold futures down for the session, but gain 0.3% for the week"" Answer this question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+""govt to keep cad in control by lower gold imports"" Answer this question: Does the news headline talk about price in the future? No
+
+""gold rate per gram: check out current gold price per gram"" Answer this question: Does the news headline talk about price in the past? Yes
+
+""gold ends lower, but off session lows"" Answer this question: Does the news headline talk about price in the past? Yes
+
+""gold extends drop after gdp, jobless claims data"" Answer this question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+""gold prices rise for a third day, buoyed by geopolitical worries"" Answer this question: Does the news headline talk about a general event (apart from prices) in the future?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Headline: ""gold price outlook for rest of 2018: it could soar on surging demand"" Now answer this question: Does the news headline talk about price going up? No
+
+Headline: ""gold prices continue gain into asia on political, economic uncertainty"" Now answer this question: Does the news headline talk about price staying constant? No
+
+Headline: ""august gold rises 1.1% at $1,263.30/oz."" Now answer this question: Does the news headline talk about price? Yes
+
+Headline: ""Gold marginally up in futures trade"" Now answer this question: Does the news headline talk about price in the future? No
+
+Headline: ""gold: the end of cheap money"" Now answer this question: Does the news headline talk about price staying constant? No
+
+Headline: ""june gold up $5 at $681.50/oz in ny"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the past?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"apollo gold cut to underperform by bmo nesbitt
+Q: Does the news headline talk about price going up? No
+
+gold surges above $1350 as dollar hits trade-war lows
+Q: Does the news headline talk about price going up? Yes
+
+high gold prices drive up imitation jewellery demand by 85%: assocham
+Q: Does the news headline talk about price in the future? No
+
+Gold climbs as US-China trade picture deteriorates
+Q: Does the news headline talk about price staying constant? No
+
+gold futures rise on further dollar weakness
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Gold edges up but dollar strength, stocks recovery cap gains
+Q: Does the news headline talk about price in the past?",yes,no,no,yes,yes,yes,no,yes,no,no
+yes_no_question,"Read this headline: ""Gold futures move lower after data show rise in Dec. U.S. ISM index""
+Now answer this question: ""Does the news headline talk about price in the past?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""gold, nortel weigh on bay street""
+Now answer this question: ""Does the news headline talk about price in the future?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Gold prices to trade sideways today: Angel Commodities""
+Now answer this question: ""Does the news headline talk about a general event (apart from prices) in the future?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""mcx gold futures trade tad higher; spot buying edges up""
+Now answer this question: ""Does the news headline talk about price staying constant?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Gold prices edge up as easing trade concerns hurt dollar""
+Now answer this question: ""Does the news headline talk about price in the future?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Gold futures settle higher for a second straight session""
+Now answer this question: ""Does the news headline talk about price going down?""
+Options:
+- No
+- Yes",no,no,no,yes,no,no,no,no,1,1
+yes_no_question,"gold settles up $3.80, or 0.3%, at $1,257.60 an ounce
+Does the news headline talk about price going down? Yes or No? No
+
+mongolia's central bank buys 8.3 tons of gold
+Does the news headline talk about price going down? Yes or No? No
+
+freeport-mcmoran copper & gold q1 eps 33c vs loss 3c
+Does the news headline talk about price staying constant? Yes or No? No
+
+Gold logs biggest one-day loss of the month, but holds above $1,200
+Does the news headline talk about price in the future? Yes or No? No
+
+Gold rebounds on strong retail buying
+Does the news headline talk about a general event (apart from prices) in the past? Yes or No? No
+
+Gold logs worst daily loss in 10 weeks after stellar jobs report
+Does the news headline talk about price staying constant? Yes or No?",no,no,no,"the news headline ""gold settles up $3",no,no,no,no,no,no
+yes_no_question,"Answer a question about this headline:
+Profit-booking, weak global cues pull gold, silver futures down
+Does the news headline talk about price in the past?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+Gold futures finish lower for a fifth straight session
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold struggles near multi-year low as Fed comments buoy dollar
+Does the news headline talk about price going down?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+gold steady ahead of fed meeting outcome
+Does the news headline compare gold with any other asset?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+gold futures pull back in morning trade
+Does the news headline talk about price going down?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+gold gains rs 255, silver rs 200 on increased buying
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"gold futures ease back on fresh dollar strength
+Does the news headline talk about price going up? Yes or No? No
+
+gold futures up $8.50 at $596.80 an ounce
+Does the news headline talk about price? Yes or No? Yes
+
+feb gold closes at $442.90/oz, up $4.70 for the day
+Does the news headline talk about price going up? Yes or No? Yes
+
+gold futures close higher for a third session
+Does the news headline talk about price going down? Yes or No? No
+
+gold futures open lower amid profit-taking
+Does the news headline talk about a general event (apart from prices) in the future? Yes or No? No
+
+Gold post soft declines as geopolitical jitters subside
+Does the news headline talk about price staying constant? Yes or No?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"gold climbs to 1-week high after yellen's speech
+Q: Does the news headline compare gold with any other asset? No
+
+Gold prices to trade higher today: Angel Commodities
+Q: Does the news headline talk about price staying constant? No
+
+gold gain is imminent, forecaster says
+Q: Does the news headline talk about price going up? Yes
+
+gold futures fall below $900 on stronger dollar
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+gold sinks to 2-week lows after host of u.s. data
+Q: Does the news headline talk about price in the future? No
+
+silver drops on profit taking, gold ends almost flat
+Q: Does the news headline talk about price in the past?",yes,no,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Headline: ""Spot Gold prices slip further"" Now answer this question: Does the news headline compare gold with any other asset? No
+
+Headline: ""gold to fall in short term on fears of third us rate hike, but long term story intact"" Now answer this question: Does the news headline talk about price in the future? No
+
+Headline: ""gold price falls as dollar strengthens"" Now answer this question: Does the news headline talk about price going down? Yes
+
+Headline: ""Feb. gold settles at $1,196.20/oz, down $3.60, or 0.3%"" Now answer this question: Does the news headline talk about price staying constant? No
+
+Headline: ""standard chartered : summer lull is lowering the floor in gold prices"" Now answer this question: Does the news headline compare gold with any other asset? No
+
+Headline: ""gold futures edge higher but upside seen limited"" Now answer this question: Does the news headline talk about price staying constant?",no,no,no,"all the given headlines compare gold with other assets, as they all mention the price of gold in the future",no,no,no,no,no,no
+yes_no_question,"Headline: ""Gold settles at a 1-week low, but still holds onto a gain for the week"" Now answer this question: Does the news headline talk about price? Yes
+
+Headline: ""dec gold climbs $3.90 to two-week high at $473.20/oz"" Now answer this question: Does the news headline talk about price going down? No
+
+Headline: ""Expect Gold prices to trade sideways: Angel Commodities"" Now answer this question: Does the news headline talk about price in the past? No
+
+Headline: ""Dec. gold down $4.70, or 0.4%, at $1,325.70/oz"" Now answer this question: Does the news headline talk about price going up? No
+
+Headline: ""gold / silver / copper futures - weekly outlook: june 16 - 20"" Now answer this question: Does the news headline talk about price? Yes
+
+Headline: ""fxtm : strong dollar weigh gold amid rising trade tensions"" Now answer this question: Does the news headline talk about price in the future?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Read this headline: ""gold prices end lower; copper bucks trend to post gains""
+Now answer this question: ""Does the news headline talk about price staying constant?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Gold settles up $4.80, or 0.4%, at $1,253.30 an ounce""
+Now answer this question: ""Does the news headline talk about price?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""Gold prices ease in Asia with support seen from India holiday demand""
+Now answer this question: ""Does the news headline talk about price going down?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Gold futures rise to Rs 26,434 per 10 gm""
+Now answer this question: ""Does the news headline talk about price?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""Akshaya Tritiya 2018 | Gold likely to test USD 1,500-1,550/oz in FY19: Himanshu Gupta""
+Now answer this question: ""Does the news headline compare gold with any other asset?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""spot gold prices up 30 cents at $956.80/troy ounce""
+Now answer this question: ""Does the news headline talk about a general event (apart from prices) in the future?""
+Options:
+- No
+- Yes",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Headline: ""metals shares end lower despite gold futures strength"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Headline: ""Bearish trend may continue in gold"" Now answer this question: Does the news headline talk about price going up? No
+
+Headline: ""gains for gold futures fade as prices settle"" Now answer this question: Does the news headline talk about price? Yes
+
+Headline: ""gold futures trade marginally lower on subdued demand"" Now answer this question: Does the news headline talk about price in the future? No
+
+Headline: ""gold futures end higher, tally two-session gain of $21"" Now answer this question: Does the news headline talk about price going up? Yes
+
+Headline: ""gold, silver bounce back on support from traders"" Now answer this question: Does the news headline compare gold with any other asset?",yes,no,no,no,no,no,no,yes,yes,yes
+yes_no_question,"""Gold down a third day on dollar strength, with inflation risk in focus"" Answer this question: Does the news headline talk about price staying constant? No
+
+""etfs : n. american gold etf inflows up in march; europe saw outflows for second month -wgc"" Answer this question: Does the news headline talk about price? No
+
+""gold futures settle at $1,234.40/oz, up $14, or 1.2%, for the session"" Answer this question: Does the news headline talk about price in the past? Yes
+
+""gold futures extend rally to fourth session, close up 1.5%"" Answer this question: Does the news headline talk about price in the future? No
+
+""gold bugs brace, as metal tests $1,000 again"" Answer this question: Does the news headline talk about price going up? No
+
+""Gold firms near $1,110 but poised for 3rd weekly drop"" Answer this question: Does the news headline talk about price going down?",yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Headline: ""goldman sachs feels even at 12% return, gold is still better than bitcoin"" Now answer this question: Does the news headline talk about price going up? No
+
+Headline: ""gold, silver surge on domestic demand, firm global cues"" Now answer this question: Does the news headline talk about price in the past? Yes
+
+Headline: ""india's gold demand falls 25% in q3"" Now answer this question: Does the news headline talk about price going down? Yes
+
+Headline: ""gold smuggling rises heavily as government's efforts to curb gold import backfire"" Now answer this question: Does the news headline talk about price going down? No
+
+Headline: ""gold atop $400 for 1st time since april"" Now answer this question: Does the news headline talk about price staying constant? No
+
+Headline: ""Gold / Silver / Copper futures - weekly outlook: February 6 - 10"" Now answer this question: Does the news headline talk about a general event (apart from prices) in the future?",no,no,no,no,no,no,yes,yes,yes,yes
+yes_no_question,"Answer a question about this headline:
+gold gains for third session as stocks wobble
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold futures mark fourth straight down session
+Does the news headline talk about price going up?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+commerce ministry favours 'restriction free' gold imports
+Does the news headline compare gold with any other asset?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+August gold settles at $1,217.30/oz, down $1.80, or 0.2%
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+MCX gold opens lower at Rs 31,211
+Does the news headline talk about price going up?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+feb gold tops $423/oz in late morning trade
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No",no,no,no,no,no,no,no,no,1,1
+yes_no_question,"Please answer a question about the following headline: ""gold inches up from near 5-mth low ahead of fed meeting""
+Does the news headline talk about price in the future? No or Yes? No
+
+Please answer a question about the following headline: ""gold slides as swiss support for referendum wanes""
+Does the news headline talk about price? No or Yes? Yes
+
+Please answer a question about the following headline: ""Gold prices end the week with a loss of 0.8%""
+Does the news headline talk about a general event (apart from prices) in the past? No or Yes? No
+
+Please answer a question about the following headline: ""gold continues slide, as greece clings to hopes for last-minute deal""
+Does the news headline talk about price going up? No or Yes? No
+
+Please answer a question about the following headline: ""Gold prices to trade higher today: Angel Commodities""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""If Comex gold rallies to $1,180-90 an ounce, sell""
+Does the news headline talk about price in the past? No or Yes?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"gold to move in a narrow range in 2017 but could move to $1450/oz in 2018
+Does the news headline talk about price in the past? Yes or No? Yes
+
+dump safe havens like gold, buy 'value' like banks, consumer cyclicals, socgen says
+Does the news headline talk about price going down? Yes or No? No
+
+gold futures down $3.60 at $1,123.90 an ounce
+Does the news headline talk about price staying constant? Yes or No? No
+
+oil, gold advance before u.s. jobs data
+Does the news headline talk about price staying constant? Yes or No? No
+
+are you going for physical gold or paper gold this_kshaya_ritiya?
+Does the news headline talk about price staying constant? Yes or No? No
+
+Gold steady as Fed caution on global economy pressures dollar
+Does the news headline talk about price staying constant? Yes or No?",yes,no,no,no,no,no,yes,yes,yes,no
+yes_no_question,"dec. gold falls $4.70, or 0.4%, to settle at $1,328/oz
+Q: Does the news headline talk about price in the past? Yes
+
+gold prices are on rise, but for raw material
+Q: Does the news headline compare gold with any other asset? No
+
+Gold, silver decline further on global cues
+Q: Does the news headline talk about a general event (apart from prices) in the past? No
+
+gold prices end lower; copper bucks trend to post gains
+Q: Does the news headline talk about price going down? Yes
+
+a surprise jump in investor and central bank gold demand
+Q: Does the news headline talk about price staying constant? No
+
+gold to hit $1,900 by early 2013: commerzbank
+Q: Does the news headline talk about a general event (apart from prices) in the past?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Please answer a question about the following headline: ""MCX GOLDGUINEA Jan contract moves up smartly""
+Does the news headline talk about price going down? No or Yes? No
+
+Please answer a question about the following headline: ""dec. gold climbs $2.50 to $626.30/oz in morning trading""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""gold climbs $1.60 to settle at $1,236.70/oz""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""More upside seen in gold prices, every dip could be opportunity to go long in silver""
+Does the news headline talk about price going up? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold futures drop rs 72 on weak global cues; silver weakens in futures trade""
+Does the news headline talk about price in the future? No or Yes? No
+
+Please answer a question about the following headline: ""gold futures down $2.20 at $627.50 an ounce""
+Does the news headline talk about price in the past? No or Yes?",yes,no,no,yes,yes,yes,no,yes,no,yes
+yes_no_question,"Please answer a question about the following headline: ""Gold futures edge up in electronic trade vs. settlement after FOMC minutes""
+Does the news headline talk about price? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold declines as funds shift to equity""
+Does the news headline compare gold with any other asset? No or Yes? No
+
+Please answer a question about the following headline: ""gold futures rise on further dollar weakness""
+Does the news headline talk about price going down? No or Yes? No
+
+Please answer a question about the following headline: ""February gold slips $2.40, or 0.2%, at $1,209/oz.""
+Does the news headline talk about a general event (apart from prices) in the future? No or Yes? No
+
+Please answer a question about the following headline: ""feb. gold falls 90 cents to $612.50/oz after $617 high""
+Does the news headline talk about price going down? No or Yes? Yes
+
+Please answer a question about the following headline: ""government fixes sovereign gold bond rate at rs 2,890/gram""
+Does the news headline talk about price? No or Yes?",no,yes,no,yes,no,no,yes,yes,yes,yes
+yes_no_question,"gold higher with eyes on dollar, iraq
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer: No
+
+Commodities - Gold Prices Move Lower as U.S. Dollar Strengthens
+Question: Does the news headline talk about price in the past?
+Answer: Yes
+
+philadelphia gold/silver index falls 0.5% to close at 105.83
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+gold climbs to log highest close in over two weeks
+Question: Does the news headline talk about price in the past?
+Answer: Yes
+
+gold futures extend gains, up 0.34% on global cues
+Question: Does the news headline talk about price staying constant?
+Answer: No
+
+Gold turns lower after Putin comments, Yellen testimony ahead
+Question: Does the news headline talk about price in the future?
+Answer:",no,no,no,yes,no,no,no,no,yes,no
+yes_no_question,"Headline: Gold at 2-week low, tallies biggest weekly loss in a month
+Question: Does the news headline talk about price in the future? No
+
+Headline: gold slips below $1,070 after fed lifts interest rates
+Question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Headline: gold futures edge lower in morning trade
+Question: Does the news headline talk about price? Yes
+
+Headline: bullionvault : 2-3 year bull market in gold bullion 'to start late-2019' on dollar decline, end of fed rate hikes
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: gold futures top $400
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: gold ends lower for second day as traders look to fed speakers for cues
+Question: Does the news headline talk about price in the future?",no,yes,no,yes,no,no,no,no,no,no
+yes_no_question,"Read this headline and answer the question
+Gold futures settle lower ahead of Fed announcement
+Does the news headline talk about price going up? No
+
+Read this headline and answer the question
+Gold prices to trade lower: Angel Commodities
+Does the news headline talk about a general event (apart from prices) in the future? No
+
+Read this headline and answer the question
+gold futures fall for a second straight session
+Does the news headline talk about price? Yes
+
+Read this headline and answer the question
+gold dips on day, but up 1%+ for the week on fed hike worries
+Does the news headline talk about price staying constant? No
+
+Read this headline and answer the question
+Gold climbs as US-China trade picture deteriorates
+Does the news headline talk about price going down? No
+
+Read this headline and answer the question
+Gold shakes off losses to finish higher
+Does the news headline talk about a general event (apart from prices) in the future?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Answer a question about this headline:
+bmo: gold to rally whenever fed pauses on tightening
+Does the news headline talk about price staying constant?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+Gold, copper prices dip as HSBC flash PMI falls sharply in August
+Does the news headline talk about price?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+gold reverses gains, down 0.1% to $995.40 an ounce
+Does the news headline talk about price going down?
+Options:
+- Yes
+- No Yes
+
+Answer a question about this headline:
+Gold prices to trade higher today: Angel Commodities
+Does the news headline talk about price in the past?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+gold closes 1.5% higher at $1,621.80 an ounce
+Does the news headline talk about a general event (apart from prices) in the future?
+Options:
+- Yes
+- No No
+
+Answer a question about this headline:
+gold prices, metals issues climb
+Does the news headline talk about a general event (apart from prices) in the past?
+Options:
+- Yes
+- No",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Given the headline ""what__ up with gold?"", what is the answer to the question ""Does the news headline talk about price staying constant?"" No
+
+Given the headline ""Feb. gold gains $14.90, or 1.2%, to $1,291.50/oz"", what is the answer to the question ""Does the news headline talk about price staying constant?"" No
+
+Given the headline ""Gold prices finish lower after 2-session climb"", what is the answer to the question ""Does the news headline talk about a general event (apart from prices) in the future?"" No
+
+Given the headline ""are gold loans going the microfinance way?"", what is the answer to the question ""Does the news headline compare gold with any other asset?"" No
+
+Given the headline ""gold futures climb above $446"", what is the answer to the question ""Does the news headline talk about a general event (apart from prices) in the future?"" No
+
+Given the headline ""dec. gold climbs $10.50, or 0.8%, to $1,292.20/oz ahead of settlement"", what is the answer to the question ""Does the news headline talk about price in the past?""",yes,yes,no,yes,yes,yes,yes,yes,no,no
+yes_no_question,"Please answer a question about the following headline: ""april gold futures up $5.20 at $665.20/ounce""
+Does the news headline talk about price going up? No or Yes? Yes
+
+Please answer a question about the following headline: ""gold ends narrowly higher as investors await fed decision""
+Does the news headline talk about price in the past? No or Yes? Yes
+
+Please answer a question about the following headline: ""Gold prices finish lower as dollar strengthens""
+Does the news headline talk about a general event (apart from prices) in the past? No or Yes? No
+
+Please answer a question about the following headline: ""gold futures close up nearly $8 for the week""
+Does the news headline talk about price going down? No or Yes? No
+
+Please answer a question about the following headline: ""spot gold quoted at $474.90 in asia trade""
+Does the news headline talk about price? No or Yes? Yes
+
+Please answer a question about the following headline: ""cboe gold index closes at 84.2, up 4%""
+Does the news headline compare gold with any other asset? No or Yes?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Given the headline ""buy gold - gold bears press bets in record numbers"", what is the answer to the question ""Does the news headline talk about price staying constant?"" No
+
+Given the headline ""buy into gold after recent drop, goldman says"", what is the answer to the question ""Does the news headline talk about price going down?"" Yes
+
+Given the headline ""gold rate per gram: check out current gold price per gram"", what is the answer to the question ""Does the news headline talk about price in the past?"" Yes
+
+Given the headline ""crude, gold futures reverse course to trade higher"", what is the answer to the question ""Does the news headline talk about price in the past?"" No
+
+Given the headline ""oil inches up; gold flip-flops after record"", what is the answer to the question ""Does the news headline talk about price going down?"" No
+
+Given the headline ""eldorado gold downgraded to neutral from outperform at credit suisse"", what is the answer to the question ""Does the news headline talk about price in the past?""",yes,no,no,"for the remaining questions, the answer to the question ""does the news headline talk about price in the past?"" is:",no,no,no,no,no,no
+yes_no_question,"Headline: gold futures mark second day of losses
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: Gold steadies after rate hike sell-off
+Question: Does the news headline talk about price going up? No
+
+Headline: `Duty hike will not reduce demand for gold ornaments_
+Question: Does the news headline talk about price going down? No
+
+Headline: gold ends up, posts a weekly gain of more than $27
+Question: Does the news headline talk about price in the future? No
+
+Headline: gold jumps more than $10 as draghi boosts euro
+Question: Does the news headline talk about price in the future? No
+
+Headline: ncdex to launch 10 gm gold contract
+Question: Does the news headline talk about a general event (apart from prices) in the future?",no,no,no,no,no,no,yes,yes,yes,yes
+yes_no_question,"Read this headline and answer the question
+invest in gold for target of rs 32000: astromoneyguru
+Does the news headline talk about price in the future? No
+
+Read this headline and answer the question
+dubai : losing the lustre: gold jewellery demand seen at 20-yr low in uae
+Does the news headline talk about a general event (apart from prices) in the future? No
+
+Read this headline and answer the question
+Gold settles at 6-week high, up about 1% for the week
+Does the news headline talk about price going down? No
+
+Read this headline and answer the question
+dec. gold last up $7.80, or 1%, at $770 in electronic trade
+Does the news headline talk about price staying constant? No
+
+Read this headline and answer the question
+correct: gold futures settle at lowest level in more than 4 weeks
+Does the news headline talk about a general event (apart from prices) in the past? No
+
+Read this headline and answer the question
+gold ends higher on senate budget, debt proposal
+Does the news headline talk about price going down?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"""government fixes rate at rs 2987/gm for sovereign gold bond"" Answer this question: Does the news headline talk about price going up? No
+
+""metals shares, gold futures weaken"" Answer this question: Does the news headline talk about price? Yes
+
+""gold importers pick up bargains as rupee firms"" Answer this question: Does the news headline talk about price going up? Yes
+
+""Gold Prices Remain Under Pressure After Upbeat U.S. Data"" Answer this question: Does the news headline talk about price in the past? Yes
+
+""Gold little changed, US non-farm payroll data in focus"" Answer this question: Does the news headline talk about price staying constant? Yes
+
+""Dec. gold down 90 cents, or less than 0.1%, at $1,323.90/oz"" Answer this question: Does the news headline talk about price going up?",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"why uncle sam is hoarding gold
+Does the news headline talk about price in the future? Yes or No? No
+
+india gold posts record, scrap selling picks up
+Does the news headline talk about price in the past? Yes or No? Yes
+
+gold hits 4-month low, slips rs 180 on overseas trend
+Does the news headline talk about price going down? Yes or No? Yes
+
+gold taps $1,300-an-ounce level, up $10.40, or 0.8%
+Does the news headline talk about price in the future? Yes or No? No
+
+gundlach sees an unusual trend in gold
+Does the news headline talk about price? Yes or No? No
+
+gold slips, pressured by dollar gains
+Does the news headline talk about a general event (apart from prices) in the past? Yes or No?",no,no,no,no,no,no,no,no,no,no
+yes_no_question,"Headline: Gold falls on Trump tax pledge, US rate hike expectations
+Question: Does the news headline talk about price in the past? Yes
+
+Headline: gold demand stays weak on rupee fall
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: Gold ends near 3-month low, down 1.8% for the week
+Question: Does the news headline talk about price going down? Yes
+
+Headline: amex gold bugs index down 6.6% for the week
+Question: Does the news headline talk about price going up? No
+
+Headline: gold climbs as broader market drops
+Question: Does the news headline talk about price staying constant? No
+
+Headline: gold closes lower for a second day
+Question: Does the news headline talk about price going up?",no,no,no,all the questions in the given headline/news content analysis are true or false,no,no,no,no,no,no
+yes_no_question,"natixis : gold needs to break 1347 to extend recovery
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+digixdao (dgd): is market unrest driving investors to this gold coin?
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+gold dips in asia on mild dollar gains, china holiday demand eyed
+Question: Does the news headline talk about a general event (apart from prices) in the past?
+Answer: No
+
+Gold rallies on positive global cues, jewellers' buying
+Question: Does the news headline talk about a general event (apart from prices) in the future?
+Answer: No
+
+aug. gold up $1.50 to end at $1,247.40/oz on comex
+Question: Does the news headline talk about price in the future?
+Answer: No
+
+gold extends losses to third session
+Question: Does the news headline talk about a general event (apart from prices) in the future?
+Answer:",no,no,no,yes,no,no,no,no,no,no
+yes_no_question,"Headline: Gold futures may climb toward $1,400 by end of year: analyst
+Question: Does the news headline talk about a general event (apart from prices) in the future? No
+
+Headline: August gold tacks on a dime to settle at $1,242/oz
+Question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Headline: gold tumbles to 9-month low at rs 8,520 
+
+Question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+Headline: gold futures at four-month low
+Question: Does the news headline talk about price in the future? No
+
+Headline: August gold up 0.1% at $1,281.40/oz, after $1,286.60 high
+Question: Does the news headline talk about price in the past? Yes
+
+Headline: gold futures back above $350
+Question: Does the news headline talk about price in the future?",no,yes,no,all the questions in the given headline/news content analysis are based on the given headline or news content,no,yes,no,no,no,no
+yes_no_question,"2018 winter olympics: snowboarder chloe kim gets __angry,_ grabs gold
+Q: Does the news headline talk about price in the past? No
+
+Gold futures post modest gains to end two-session skid
+Q: Does the news headline talk about price in the past? Yes
+
+gold rises for second day
+Q: Does the news headline talk about price going down? No
+
+aug gold falls $2.40 to $424.70/oz in morning trade
+Q: Does the news headline talk about price? Yes
+
+glencore to look at kazzinc gold assets options
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+gold etfs record rs 900 cr outflow in 2015; aum down 20%
+Q: Does the news headline talk about price in the past?",yes,no,no,yes,no,no,yes,yes,yes,yes
+yes_no_question,"""see gold range bound; buy copper on dips: barclays"" Answer this question: Does the news headline talk about price going down? No
+
+""This gold play__ breakout looks enticing as Trump swats at the dollar"" Answer this question: Does the news headline talk about price going down? No
+
+""Gold Prices Remain Supported on U.S. Dollar Softness"" Answer this question: Does the news headline talk about price in the past? Yes
+
+""gold futures down $31.40 at $1,155.60 an ounce"" Answer this question: Does the news headline talk about price in the future? No
+
+""December gold $4.90, or 0.4%, lower at $1,313.20/oz."" Answer this question: Does the news headline talk about a general event (apart from prices) in the past? No
+
+""Gold dips as US-China trade war fears props up dollar"" Answer this question: Does the news headline talk about price?",yes,yes,no,yes,yes,yes,yes,yes,yes,yes
+yes_no_question,"Read this headline: ""gold futures drop as fed policy comes into focus""
+Now answer this question: ""Does the news headline talk about price?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""Dec. gold falls 20 cents to settle at $1,310.60/oz""
+Now answer this question: ""Does the news headline talk about price in the future?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""Investors pull out Rs 775 cr from gold ETFs in FY'17""
+Now answer this question: ""Does the news headline compare gold with any other asset?""
+Options:
+- No
+- Yes No
+
+Read this headline: ""gold, silver trade higher on rising geopolitical tensions""
+Now answer this question: ""Does the news headline compare gold with any other asset?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""gold settles slightly higher after touching multimonth lows""
+Now answer this question: ""Does the news headline talk about price?""
+Options:
+- No
+- Yes Yes
+
+Read this headline: ""gold futures fall over 1% as dollar surges vs. rivals""
+Now answer this question: ""Does the news headline talk about a general event (apart from prices) in the past?""
+Options:
+- No
+- Yes",no,no,no,no,no,no,yes,yes,yes,yes
+yes_no_question,"Gold remains lower after flurry of U.S. data
+Q: Does the news headline talk about price going up? No
+
+gold futures recover on better global trend
+Q: Does the news headline talk about price staying constant? No
+
+Gold sees highest close since April after weak jobs report
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+MCX GOLD Dec contract trades lower
+Q: Does the news headline talk about price going down? Yes
+
+gold hits new high on rising investment demand
+Q: Does the news headline talk about a general event (apart from prices) in the future? No
+
+have a question about gold? ask the author of __recious metals investing for dummies_ now
+Q: Does the news headline talk about price staying constant?",no,no,no,yes,no,no,no,no,no,no

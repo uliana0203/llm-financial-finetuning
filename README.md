@@ -77,6 +77,15 @@ DEEPSEEK_BASE_URL=https://api.deepseek.com/v1
 | `eda_sujet_finance.ipynb` | Exploratory data analysis - label distributions, token lengths, word frequencies |
 | `finetuning_sujet_finance.ipynb` | Full fine-tuning pipeline — baselines, LoRA, QLoRA, evaluation |
 
+## Precomputed Results
+
+| File | Description |
+|------|-------------|
+| `results_df.csv` | Predictions from all 9 models on 198 inference examples |
+| `latencies.json` | Average inference latency per model (seconds/query) |
+
+These files allow reproducing the evaluation cells without re-running all models.
+
 ## Hardware
 
 Tested on NVIDIA RTX 3050 4GB Laptop GPU. LoRA requires gradient checkpointing and batch size 1. QLoRA runs comfortably within 4 GB VRAM.
